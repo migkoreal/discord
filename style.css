@@ -1,0 +1,242 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2f3136;
+    color: #dcddde;
+}
+
+/* ===== LOGIN / CADASTRO ===== */
+.login-box {
+    width: 360px;
+    margin: 60px auto;
+    background-color: #36393f;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+}
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+    background-color: #40444b;
+    color: #dcddde;
+}
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #7289da;
+    color: #fff;
+    cursor: pointer;
+}
+.login-box button:hover { background-color: #5b6eae; }
+
+/* ===== CHAT PRINCIPAL ===== */
+.chat-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* ===== MENU LATERAL ===== */
+.sidebar {
+    width: 250px;
+    background-color: #202225;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    overflow-y: auto;
+}
+.sidebar h2 {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.sidebar button {
+    background-color: #36393f;
+    border: none;
+    border-radius: 5px;
+    color: #dcddde;
+    padding: 8px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    text-align: left;
+}
+.sidebar button:hover { background-color: #4f545c; }
+
+/* ===== ÁREA DE CHAT ===== */
+.chat-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #2f3136;
+    padding: 10px;
+}
+
+/* Cabeçalho com o nome do servidor ou PV */
+.chat-header {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    background-color: #36393f;
+    padding: 0 10px;
+    font-weight: bold;
+    font-size: 18px;
+    border-bottom: 1px solid #202225;
+}
+
+/* Janela das mensagens */
+.chat-window {
+    flex: 1;
+    background-color: #2f3136;
+    padding: 10px;
+    overflow-y: auto;
+    border-bottom: 1px solid #202225;
+}
+
+/* Mensagens */
+.message {
+    margin-bottom: 10px;
+}
+.message .author {
+    font-weight: bold;
+    margin-right: 5px;
+}
+.message .content {
+    display: inline-block;
+}
+
+/* ===== INPUT DE CHAT ===== */
+.chat-input-container {
+    display: flex;
+    padding: 5px;
+    background-color: #40444b;
+}
+.chat-input-container input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #303339;
+    color: #dcddde;
+}
+.chat-input-container button {
+    margin-left: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #7289da;
+    color: #fff;
+    cursor: pointer;
+}
+.chat-input-container button:hover { background-color: #5b6eae; }
+
+/* ===== PERFIS ===== */
+.profile-card {
+    background-color: #36393f;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.profile-banner {
+    width: 100%;
+    height: 100px;
+    background-color: #7289da;
+    border-radius: 5px 5px 0 0;
+}
+.profile-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-top: -30px;
+    border: 3px solid #2f3136;
+}
+.profile-info {
+    margin-top: 10px;
+}
+.profile-info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+.profile-info p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #b9bbbe;
+}
+
+/* ===== STATUS ONLINE/OFFLINE ===== */
+.status {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+.status.online { background-color: #43b581; }
+.status.offline { background-color: #747f8d; }
+
+/* ===== BOTÕES DE FUNÇÃO ===== */
+.button-small {
+    padding: 5px 8px;
+    font-size: 12px;
+    border-radius: 5px;
+    border: none;
+    margin: 2px;
+    cursor: pointer;
+}
+.button-small:hover { opacity: 0.8; }
+
+/* ===== UPLOAD / EMOJIS ===== */
+.upload-btn {
+    margin-left: 5px;
+    background-color: #7289da;
+}
+.upload-btn:hover { background-color: #5b6eae; }
+.emoji-btn {
+    margin-left: 5px;
+    background-color: #faa61a;
+}
+.emoji-btn:hover { background-color: #d48815; }
+
+/* ===== SERVIDORES E AMIGOS ===== */
+.server-list, .friend-list {
+    max-height: 250px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+.server-item, .friend-item {
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 3px;
+    background-color: #2f3136;
+    cursor: pointer;
+}
+.server-item:hover, .friend-item:hover { background-color: #40444b; }
+
+/* ===== POPUP DE CONFIRMAÇÃO ===== */
+.popup {
+    position: fixed;
+    top: 0; left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    display:none;
+}
+.popup .content {
+    background:#36393f;
+    padding:20px;
+    border-radius:8px;
+    text-align:center;
+}
