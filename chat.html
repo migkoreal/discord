@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Chat Zg</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== CONTAINER PRINCIPAL ===== -->
+<div class="chat-container">
+
+    <!-- ===== MENU LATERAL ===== -->
+    <div class="sidebar">
+        <h2>Chat Zg</h2>
+
+        <div>
+            <h3>Amigos</h3>
+            <div class="friend-list" id="friendList">
+                <!-- Lista de amigos dinâmica -->
+            </div>
+        </div>
+
+        <div>
+            <h3>Servidores</h3>
+            <div class="server-list" id="serverList">
+                <!-- Lista de servidores dinâmica -->
+            </div>
+            <input type="text" id="serverSearch" placeholder="Pesquisar servidor">
+            <button onclick="entrarServidor()">Entrar</button>
+        </div>
+
+        <div>
+            <h3>Comandos</h3>
+            <button onclick="mostrarComando('/limpar')">/limpar</button>
+            <button onclick="mostrarComando('/bot')">/bot</button>
+            <button onclick="mostrarComando('/status')">/status</button>
+            <button onclick="mostrarComando('/admin')">/admin</button>
+        </div>
+
+    </div>
+
+    <!-- ===== ÁREA DE CHAT ===== -->
+    <div class="chat-main">
+        <!-- Cabeçalho -->
+        <div class="chat-header" id="chatHeader">Bem-vindo ao Chat Zg</div>
+
+        <!-- Janela de mensagens -->
+        <div class="chat-window" id="chatWindow">
+            <!-- Mensagens serão adicionadas dinamicamente -->
+        </div>
+
+        <!-- Input e botões -->
+        <div class="chat-input-container">
+            <input type="text" id="chatInput" placeholder="Digite sua mensagem ou comando...">
+            <button onclick="enviarMensagem()">Enviar</button>
+            <button class="emoji-btn" onclick="abrirEmoji()">😀</button>
+            <button class="upload-btn" onclick="abrirUpload()">📎</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- ===== POPUP DE CONFIRMAÇÃO ===== -->
+<div class="popup" id="popup">
+    <div class="content" id="popupContent">
+        <p>Mensagem de confirmação</p>
+        <button onclick="fecharPopup()">Fechar</button>
+    </div>
+</div>
+
+<!-- ===== SCRIPT ===== -->
+<script src="script.js"></script>
+
+</body>
+  </html>
